@@ -1,6 +1,6 @@
 The package has the following limitations:
 
-## conversion of require to import
+## Conversion require => import
 
 ### Inaccurate de-structuring
 
